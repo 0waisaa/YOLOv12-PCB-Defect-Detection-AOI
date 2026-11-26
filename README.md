@@ -23,7 +23,6 @@ Validation set (460 images, 543 instances), Tesla T4:
 - Inference: **8.4 ms/image** on a T4 GPU (about 100+ FPS)
 - Model: YOLOv12s, 9.2M parameters, 19 MB weights
 
-Add your confusion matrix and PR curve here:
 
 ![confusion matrix](assets/confusion_matrix.png)
 ![PR curve](assets/PR_curve.png)
